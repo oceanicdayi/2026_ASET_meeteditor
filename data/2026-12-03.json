@@ -23,6 +23,12 @@
       "text": "好像看到一個在youtube上面有看過的老師。",
       "type": "使用者當下原話",
       "status": "尚未確認身分"
+    },
+    {
+      "order": 3,
+      "text": "了解一個期刊，就像參加一個宴會，先看先聽一群一群人在討論什麼，再加入自己意見。",
+      "type": "使用者現場心得原話",
+      "section": "journal-as-conversation"
     }
   ],
   "photos": [
@@ -70,7 +76,172 @@
       "width": 864,
       "height": 1536,
       "sha256": "ad457aecfb2bfe728bb138fa9d88c24cc3b7b37ab6acc028a76e741ee3ddd070"
+    },
+    {
+      "id": "1000053361",
+      "src": "assets/images/1000053361.webp",
+      "original_filename": "1000053361.jpg",
+      "caption": "科學創造力專刊徵稿資訊",
+      "width": 1536,
+      "height": 864,
+      "sha256": "86f7496586518ce5c22626f9d50054eb01dd039bd777eca266dd0829fc98a8f2",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053362",
+      "src": "assets/images/1000053362.webp",
+      "original_filename": "1000053362.jpg",
+      "caption": "科學創造力專刊：摘要、全文與修訂時程",
+      "width": 1536,
+      "height": 864,
+      "sha256": "9621681706e5b0d43024a86a6e1e84d2cb4b24b45bf0bbe6e49b60ce15ca6125",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053364",
+      "src": "assets/images/1000053364.webp",
+      "original_filename": "1000053364.jpg",
+      "caption": "Know your audience：期刊社群與讀者",
+      "width": 1536,
+      "height": 864,
+      "sha256": "709b50800fafbdefbb63058f4aa72716184a9f45620f4483f0b703788510533c",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053365",
+      "src": "assets/images/1000053365.webp",
+      "original_filename": "1000053365.jpg",
+      "caption": "Know your audience：加入對話與社群",
+      "width": 1536,
+      "height": 864,
+      "sha256": "cd8f685b907e509a8ffee742433dc56f3670b28509566097ebc6f9d7c011ebbe",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053366",
+      "src": "assets/images/1000053366.webp",
+      "original_filename": "1000053366.jpg",
+      "caption": "Know your audience：期刊研究與投稿前準備",
+      "width": 1536,
+      "height": 864,
+      "sha256": "7b7720aee56767773c0e51785ceccb5c5c936655bc11441f3096dffd41db2bb9",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053367",
+      "src": "assets/images/1000053367.webp",
+      "original_filename": "1000053367.jpg",
+      "caption": "Thinking about your manuscript：論文規劃重點",
+      "width": 1536,
+      "height": 864,
+      "sha256": "7f277bf81d40be3ed94af44903a6740d5ee49dea6cab454479c523aff55ab2cc",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053368",
+      "src": "assets/images/1000053368.webp",
+      "original_filename": "1000053368.jpg",
+      "caption": "Why publish：發表的目的",
+      "width": 1536,
+      "height": 864,
+      "sha256": "dda714ed1837a8227bf3407e47213e36d69ab2348b8c137d970f4626eee49152",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053369",
+      "src": "assets/images/1000053369.webp",
+      "original_filename": "1000053369.jpg",
+      "caption": "Why is peer review necessary：同儕審查的作用",
+      "width": 1536,
+      "height": 864,
+      "sha256": "fce9a1242e700e8c06f64a04e0b1ea49fc9d5132d1080b15f10ecf160d2fb3cb",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053370",
+      "src": "assets/images/1000053370.webp",
+      "original_filename": "1000053370.jpg",
+      "caption": "Why is peer review necessary：五項作用",
+      "width": 1536,
+      "height": 864,
+      "sha256": "16bfd2e3b9ee5a9e01cd79623b1d5c1f4ff98d5eba15eb4257aca6cb039ea0e6",
+      "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053371",
+      "src": "assets/images/1000053371.webp",
+      "original_filename": "1000053371.jpg",
+      "caption": "同儕審查投影片與現場分享",
+      "width": 1536,
+      "height": 864,
+      "sha256": "4433eb6a7b2714ff675d124af7c97ae9c60570ab33508d401027c044ee67b6fd",
+      "section": "journal-as-conversation"
     }
   ],
-  "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。"
+  "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。",
+  "notes": [
+    {
+      "path": "notes/2026-12-03-first-conference.md",
+      "title": "第一次參會紀錄"
+    },
+    {
+      "path": "notes/2026-12-03-journal-as-conversation.md",
+      "title": "了解期刊，就像加入一場宴會"
+    }
+  ],
+  "slide_summaries": [
+    {
+      "topic": "發表的目的",
+      "summary": "交流想法、累積領域知識、全球傳播與建立學術聲譽。",
+      "photo_ids": [
+        "1000053368"
+      ]
+    },
+    {
+      "topic": "認識期刊讀者與社群",
+      "summary": "投稿是加入對話與社群；閱讀近期文章及 Aims and Scope，了解編輯、作者、讀者、審查與開放取用政策。",
+      "photo_ids": [
+        "1000053364",
+        "1000053365",
+        "1000053366"
+      ]
+    },
+    {
+      "topic": "論文規劃",
+      "summary": "清楚的研究問題、社群需求、相關文獻、理論架構、透明的方法、以發現支持結論、全文一致性及研究貢獻。",
+      "photo_ids": [
+        "1000053367"
+      ]
+    },
+    {
+      "topic": "同儕審查",
+      "summary": "獨立專家評估可發現錯誤與文獻缺漏、改善讀者適切性、促成討論並提升研究品質。",
+      "photo_ids": [
+        "1000053369",
+        "1000053370",
+        "1000053371"
+      ]
+    }
+  ],
+  "special_issue": {
+    "journal": "International Journal of Science Education",
+    "title": "What Makes Creativity Scientific? Recognising and Cultivating Scientific Creativity in Science Education",
+    "abstract_word_count": {
+      "min": 600,
+      "max": 1000
+    },
+    "timeline": {
+      "abstract_deadline": "2027-02-15",
+      "full_paper_invitation": "2027-03-15",
+      "manuscript_deadline": "2027-09-15",
+      "first_feedback": "2027-12-15",
+      "revision_deadline": "2028-02-28"
+    },
+    "source_photo_ids": [
+      "1000053361",
+      "1000053362"
+    ],
+    "source_date": "2026-12-03",
+    "verification_status": "僅依現場投影片記錄，未查核官方徵稿頁或後續變動"
+  }
 }

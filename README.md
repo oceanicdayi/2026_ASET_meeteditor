@@ -10,12 +10,17 @@
 
 後續小發現：好像看到一位曾在 YouTube 上看過的老師，尚未確認。
 
+新增心得：**了解期刊，就像加入一場宴會。先看、先聽，再以研究證據加入對話。**
+
+[閱讀心得與投影片重點](notes/2026-12-03-journal-as-conversation.md)
+
 ## 素材索引
 
 | 路徑 | 內容 |
 | --- | --- |
-| [notes/2026-12-03-first-conference.md](notes/2026-12-03-first-conference.md) | 完整參會紀錄、原話與五張照片 |
-| [assets/images/](assets/images/) | 五張現場照片，保留原始影像內容 |
+| [notes/2026-12-03-first-conference.md](notes/2026-12-03-first-conference.md) | 入場紀錄、原話與最初五張照片 |
+| [notes/2026-12-03-journal-as-conversation.md](notes/2026-12-03-journal-as-conversation.md) | 宴會比喻、投稿與同儕審查摘要、專刊照片資訊及10張新增照片 |
+| [assets/images/](assets/images/) | 15張現場照片，保留原始影像內容 |
 | [data/2026-12-03.json](data/2026-12-03.json) | 活動資訊、原話、照片路徑、圖說、尺寸與雜湊值 |
 
 ## 後續網頁使用
