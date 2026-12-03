@@ -1,0 +1,76 @@
+{
+  "event": {
+    "title": "與期刊編輯有約",
+    "title_en": "Insights from the Editors",
+    "conference": "2026年第42屆科學教育國際研討會（ASET 2026）",
+    "date": "2026-12-03",
+    "timezone": "Asia/Taipei",
+    "start_time": "13:30",
+    "end_time": "17:00",
+    "venue": "國立臺灣師範大學公館校區，科學教育大樓5樓演講廳",
+    "card_number": "007",
+    "source": "使用者提供的活動通知與現場投影片照片"
+  },
+  "note": "notes/2026-12-03-first-conference.md",
+  "observations": [
+    {
+      "order": 1,
+      "text": "演講廳內的冷氣好冷，沒有一個認識的人，也沒有人認識我，感覺好新鮮，很有趣。很多外國人參加，期刊編輯看起來都是來自國外。",
+      "type": "使用者當下原話"
+    },
+    {
+      "order": 2,
+      "text": "好像看到一個在youtube上面有看過的老師。",
+      "type": "使用者當下原話",
+      "status": "尚未確認身分"
+    }
+  ],
+  "photos": [
+    {
+      "id": "1000053345",
+      "src": "assets/images/1000053345.webp",
+      "original_filename": "1000053345.jpg",
+      "caption": "手持007號活動卡的參會紀念照",
+      "width": 1152,
+      "height": 1536,
+      "sha256": "bb3af09f9abe918a5b6d986c1771f4179daa70a3e8e5741272965b4de4f76f62"
+    },
+    {
+      "id": "1000053346",
+      "src": "assets/images/1000053346.webp",
+      "original_filename": "1000053346.jpg",
+      "caption": "工作坊演講廳現場",
+      "width": 1536,
+      "height": 864,
+      "sha256": "d187285b4d0209c51b7393dc1f417e3d3bda6b555930dd3ee6a77fe359989117"
+    },
+    {
+      "id": "1000053341",
+      "src": "assets/images/1000053341.webp",
+      "original_filename": "1000053341.jpg",
+      "caption": "活動通知與報到資訊",
+      "width": 1536,
+      "height": 864,
+      "sha256": "141b19a0098a9474c0047f5c9b8a1ca61ef2f723eefea573ff96b3cecc800b75"
+    },
+    {
+      "id": "1000053347",
+      "src": "assets/images/1000053347.webp",
+      "original_filename": "1000053347.jpg",
+      "caption": "與期刊編輯有約活動投影片",
+      "width": 1536,
+      "height": 864,
+      "sha256": "891d18c60ee818de09b4a4a8d5d7d865c8859af8285c9fc4d1b0c5e888e044a3"
+    },
+    {
+      "id": "1000053348",
+      "src": "assets/images/1000053348.webp",
+      "original_filename": "1000053348.jpg",
+      "caption": "現場續記：好像在 YouTube 看過的老師，尚未確認",
+      "width": 864,
+      "height": 1536,
+      "sha256": "ad457aecfb2bfe728bb138fa9d88c24cc3b7b37ab6acc028a76e741ee3ddd070"
+    }
+  ],
+  "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。"
+}
