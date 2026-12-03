@@ -42,3 +42,7 @@
 > 了解一個期刊，就像參加一個宴會，先看先聽一群一群人在討論什麼，再加入自己意見。
 
 [閱讀本次心得、投影片摘要與10張新增照片](2026-12-03-journal-as-conversation.md)
+
+## 場次續記：審稿建議與期刊介紹
+
+[閱讀 JRST 審稿建議與 Studies in Science Education 場次紀錄](2026-12-03-jrst-reviewing.md)

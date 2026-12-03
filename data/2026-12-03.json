@@ -176,6 +176,36 @@
       "height": 864,
       "sha256": "4433eb6a7b2714ff675d124af7c97ae9c60570ab33508d401027c044ee67b6fd",
       "section": "journal-as-conversation"
+    },
+    {
+      "id": "1000053372",
+      "src": "assets/images/1000053372.webp",
+      "original_filename": "1000053372.jpg",
+      "caption": "JRST：Publishing, Reviewing, and Writing for JRST 標題頁",
+      "width": 1536,
+      "height": 864,
+      "sha256": "e481edbc56b92df3f59349a22efdd7b22052c938801b0b118f42dec017f1536a",
+      "section": "jrst-reviewing"
+    },
+    {
+      "id": "1000053376",
+      "src": "assets/images/1000053376.webp",
+      "original_filename": "1000053376.jpg",
+      "caption": "JRST：General Suggestions for Reviewers 審稿建議",
+      "width": 1536,
+      "height": 864,
+      "sha256": "90c9015decbd2229b7ca4aecdff951489dab3bc5b0f34193967c6f5c9ce64c59",
+      "section": "jrst-reviewing"
+    },
+    {
+      "id": "1000053377",
+      "src": "assets/images/1000053377.webp",
+      "original_filename": "1000053377.jpg",
+      "caption": "Studies in Science Education：Meet the Editors 標題頁",
+      "width": 1536,
+      "height": 864,
+      "sha256": "2a1aa0b3a940a9b374dbb332ea8f303e5847fd2e53ed8b7eed8e11506fad8b32",
+      "section": "jrst-reviewing"
     }
   ],
   "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。",
@@ -187,6 +217,10 @@
     {
       "path": "notes/2026-12-03-journal-as-conversation.md",
       "title": "了解期刊，就像加入一場宴會"
+    },
+    {
+      "path": "notes/2026-12-03-jrst-reviewing.md",
+      "title": "JRST 審稿建議與 Studies in Science Education 場次紀錄"
     }
   ],
   "slide_summaries": [
@@ -220,6 +254,21 @@
         "1000053369",
         "1000053370",
         "1000053371"
+      ]
+    },
+    {
+      "topic": "JRST 審稿者建議",
+      "summary": "仔細閱讀；檢視緒論、理論背景、方法、結果與討論；提供具體且具支持性的回饋；判斷問題是否可修正或需要不同研究設計；評估對領域的貢獻。",
+      "photo_ids": [
+        "1000053372",
+        "1000053376"
+      ]
+    },
+    {
+      "topic": "Studies in Science Education 場次標題",
+      "summary": "標題頁署名 Dr ONG Yann Shiou，列出該刊主編及新加坡 NIE／NTU 所屬資訊；本次僅記錄標題頁文字。",
+      "photo_ids": [
+        "1000053377"
       ]
     }
   ],
