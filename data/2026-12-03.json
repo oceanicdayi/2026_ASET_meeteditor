@@ -29,6 +29,13 @@
       "text": "了解一個期刊，就像參加一個宴會，先看先聽一群一群人在討論什麼，再加入自己意見。",
       "type": "使用者現場心得原話",
       "section": "journal-as-conversation"
+    },
+    {
+      "order": 4,
+      "text": "我比較適合投這個期刊",
+      "type": "使用者現場原話",
+      "section": "ijse-target",
+      "journal": "International Journal of Science Education"
     }
   ],
   "photos": [
@@ -206,6 +213,16 @@
       "height": 864,
       "sha256": "2a1aa0b3a940a9b374dbb332ea8f303e5847fd2e53ed8b7eed8e11506fad8b32",
       "section": "jrst-reviewing"
+    },
+    {
+      "id": "1000053382",
+      "src": "assets/images/1000053382.webp",
+      "original_filename": "1000053382.jpg",
+      "caption": "International Journal of Science Education：目前較傾向的投稿期刊",
+      "width": 709,
+      "height": 1536,
+      "sha256": "277b60da8af793b001f1532aa95538b8ab294310ced5a374ae5f99d8bbc2d285",
+      "section": "ijse-target"
     }
   ],
   "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。",
@@ -221,6 +238,10 @@
     {
       "path": "notes/2026-12-03-jrst-reviewing.md",
       "title": "JRST 審稿建議與 Studies in Science Education 場次紀錄"
+    },
+    {
+      "path": "notes/2026-12-03-ijse-target.md",
+      "title": "投稿方向初步選擇：IJSE"
     }
   ],
   "slide_summaries": [
@@ -292,5 +313,13 @@
     ],
     "source_date": "2026-12-03",
     "verification_status": "僅依現場投影片記錄，未查核官方徵稿頁或後續變動"
+  },
+  "submission_preference": {
+    "journal": "International Journal of Science Education",
+    "status": "目前較傾向的科教投稿方向；未指定稿件，尚未投稿",
+    "source": "使用者原話及1000053382照片",
+    "recorded_date": "2026-12-03",
+    "scope_source": "https://www.tandfonline.com/journals/TSED",
+    "assessment_status": "依官方搜尋結果與既有研究方向初步判斷，未審讀目前稿件"
   }
 }

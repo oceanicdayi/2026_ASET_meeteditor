@@ -21,7 +21,8 @@
 | [notes/2026-12-03-first-conference.md](notes/2026-12-03-first-conference.md) | 入場紀錄、原話與最初五張照片 |
 | [notes/2026-12-03-journal-as-conversation.md](notes/2026-12-03-journal-as-conversation.md) | 宴會比喻、投稿與同儕審查摘要、專刊照片資訊及10張新增照片 |
 | [notes/2026-12-03-jrst-reviewing.md](notes/2026-12-03-jrst-reviewing.md) | JRST 審稿建議、Studies in Science Education 場次文字與3張新增照片 |
-| [assets/images/](assets/images/) | 18張現場照片，保留原始影像內容 |
+| [notes/2026-12-03-ijse-target.md](notes/2026-12-03-ijse-target.md) | 目前較傾向投稿 IJSE：原話、照片與初步契合度分析 |
+| [assets/images/](assets/images/) | 19張現場照片，保留原始影像內容 |
 | [data/2026-12-03.json](data/2026-12-03.json) | 活動資訊、原話、照片路徑、圖說、尺寸與雜湊值 |
 
 ## 後續網頁使用

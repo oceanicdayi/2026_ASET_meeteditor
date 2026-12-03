@@ -46,3 +46,9 @@
 ## 場次續記：審稿建議與期刊介紹
 
 [閱讀 JRST 審稿建議與 Studies in Science Education 場次紀錄](2026-12-03-jrst-reviewing.md)
+
+## 投稿方向續記
+
+> 我比較適合投這個期刊
+
+[目前較傾向的期刊：International Journal of Science Education（IJSE）](2026-12-03-ijse-target.md)
