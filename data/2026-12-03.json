@@ -223,6 +223,24 @@
       "height": 1536,
       "sha256": "277b60da8af793b001f1532aa95538b8ab294310ced5a374ae5f99d8bbc2d285",
       "section": "ijse-target"
+    },
+    {
+      "id": "aset-workshop-cjse-title",
+      "src": "assets/images/aset-workshop-cjse-title.jpg",
+      "original_filename": "aset-workshop-cjse-title.jpg",
+      "caption": "投影片 1/21：CJSE 期刊識別與主編資訊（楊芳瑩教授，臺灣師大）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "ff27707702dd4ff3070deb393189ef86934a8ef71f10c44aace3a75e06a529c5"
+    },
+    {
+      "id": "aset-workshop-cjse-overview",
+      "src": "assets/images/aset-workshop-cjse-overview.jpg",
+      "original_filename": "aset-workshop-cjse-overview.jpg",
+      "caption": "投影片 2/21：Journal Overview，五項期刊基本資訊",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7e7a768913c6334e6061aafdc9df5ff75f790e0b839f2cfe6eb11754a7883fd8"
     }
   ],
   "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。",
