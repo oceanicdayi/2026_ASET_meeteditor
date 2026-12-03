@@ -23,7 +23,8 @@
 | [notes/2026-12-03-jrst-reviewing.md](notes/2026-12-03-jrst-reviewing.md) | JRST 審稿建議、Studies in Science Education 場次文字與3張新增照片 |
 | [notes/2026-12-03-cjse-session.md](notes/2026-12-03-cjse-session.md) | CJSE 期刊場次：主編楊芳瑩介紹 Contemporary Journal of Science Education（含8張投影片照片：識別、概覽、契合度、可刊性、證據、審稿視角、AI使用規範、作者自問） |
 | [notes/2026-12-03-ijse-target.md](notes/2026-12-03-ijse-target.md) | 目前較傾向投稿 IJSE：原話、照片與初步契合度分析 |
-| [assets/images/](assets/images/) | 19張現場照片，保留原始影像內容 |
+| [notes/2026-12-03-submit-qa.md](notes/2026-12-03-submit-qa.md) | 我的提問與編輯回應：投稿後長時間無消息怎麼辦（仍在尋找審稿人） |
+| [assets/images/](assets/images/) | 27張現場照片，保留原始影像內容 |
 | [data/2026-12-03.json](data/2026-12-03.json) | 活動資訊、原話、照片路徑、圖說、尺寸與雜湊值 |
 
 ## 後續網頁使用
