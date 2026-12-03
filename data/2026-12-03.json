@@ -241,6 +241,60 @@
       "width": 1280,
       "height": 720,
       "sha256": "7e7a768913c6334e6061aafdc9df5ff75f790e0b839f2cfe6eb11754a7883fd8"
+    },
+    {
+      "id": "aset-workshop-cjse-fit",
+      "src": "assets/images/aset-workshop-cjse-fit.jpg",
+      "original_filename": "img_fbec49435793.jpg",
+      "caption": "投影片 10/21：Is Your Manuscript a Good Fit for CJSE?（投稿要件與科學教育關聯性）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "81a4988a14c2a2a6b587ee849e9843ba7baddfe1fc30bbb1b0a9e288fb885cab"
+    },
+    {
+      "id": "aset-workshop-cjse-publishable",
+      "src": "assets/images/aset-workshop-cjse-publishable.jpg",
+      "original_filename": "img_8d0828fa2791.jpg",
+      "caption": "投影片 11/21：What Makes a Manuscript Publishable?（七部件對齊與連貫論證）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "74eaffbf93e130e9398d1ffa1e147102062d06cc959d90994e676a5e91defc7f"
+    },
+    {
+      "id": "aset-workshop-cjse-evidence",
+      "src": "assets/images/aset-workshop-cjse-evidence.jpg",
+      "original_filename": "img_c5495610da98.jpg",
+      "caption": "投影片 12/21：Is the Argument Supported by Convincing Evidence?（量化/質化證據標準）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "7b94019b5d06c487eba73d24fd5445ea40ae7d41c28fd6f6abba906a4d3c25ad"
+    },
+    {
+      "id": "aset-workshop-cjse-reviewer-questions",
+      "src": "assets/images/aset-workshop-cjse-reviewer-questions.jpg",
+      "original_filename": "img_9445cf839110.jpg",
+      "caption": "投影片 13/21：Through the Eyes of a CJSE Reviewer（審稿人六問）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "1254595b65796a14e7f619b1d628fddc652f67348a798666b131738a6ce1d4c5"
+    },
+    {
+      "id": "aset-workshop-cjse-ai-use",
+      "src": "assets/images/aset-workshop-cjse-ai-use.jpg",
+      "original_filename": "img_b6de1c143501.jpg",
+      "caption": "投影片：Responsible Use of AI in Manuscript Preparation（AI 使用三級規範）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "524e3ed4542ae28600c767680410720750de743d972aa8145c2d8549b30a5f96"
+    },
+    {
+      "id": "aset-workshop-cjse-author-questions",
+      "src": "assets/images/aset-workshop-cjse-author-questions.jpg",
+      "original_filename": "img_35861de24f5b.jpg",
+      "caption": "投影片：Questions Authors Should Ask Before Submission（作者六項自問）",
+      "width": 1280,
+      "height": 720,
+      "sha256": "e435fbc60a9442e492dbd7ba50268466fd7342a5ead49e7dd011c2defdc54740"
     }
   ],
   "editorial_note": "「編輯看起來都是來自國外」為當下第一印象；照片中的活動名單包括臺灣及海外學者。照片人物未作身分辨識。",
